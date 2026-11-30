@@ -2,6 +2,7 @@ package enset.ma.customerservice.web;
 
 import enset.ma.customerservice.entities.Customer;
 import enset.ma.customerservice.service.CustomerService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -9,6 +10,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/customer-service")
 public class CustomerController {
+    @Autowired
     private CustomerService customerService;
     @GetMapping("/customer")
     public List<Customer> findall(){

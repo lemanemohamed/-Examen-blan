@@ -8,7 +8,12 @@ import java.util.List;
 
 @Service
 public class CustomerService {
+
     private CustomerRepos customerRepos;
+    public CustomerService(CustomerRepos customerRepos) {
+        this.customerRepos = customerRepos;
+    }
+
 
     public List<Customer> getallcustomer(){
         return customerRepos.findAll();
